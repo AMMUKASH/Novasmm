@@ -1,0 +1,61 @@
+{
+  "name": "NOVA SMM Panel Bot",
+  "description": "Telegram bot with small-caps UI, start image, force-subscribe check, full guide, /complete admin command, and start/add/leave/all logging.",
+  "keywords": ["telegram", "bot", "nova", "python"],
+  "env": {
+    "BOT_TOKEN": {
+      "description": "Telegram Bot Token",
+      "value": "9143294780:AAFDhUdiVN-5yAjlVIyvNOh3GSyzoUx-Zsw"
+    },
+    "BOT_USERNAME": {
+      "description": "Bot username without @",
+      "value": "NovaSmmPanalbot"
+    },
+    "UPDATE_CHANNEL": {
+      "description": "Updates channel URL",
+      "value": "https://t.me/NovaBot_Update"
+    },
+    "UPDATE_CHANNEL_USERNAME": {
+      "description": "Updates channel username without @ for force-sub check",
+      "value": "NovaBot_Update"
+    },
+    "SUPPORT_CHAT": {
+      "description": "Support chat or group URL",
+      "value": "https://t.me/+C7gu3hgdX3ljNTZh"
+    },
+    "OWNER_USERNAME": {
+      "description": "Owner Telegram username",
+      "value": "@CoderNova"
+    },
+    "OWNER_ID": {
+      "description": "Owner numeric Telegram ID",
+      "value": "8724182918"
+    },
+    "START_IMAGE_URL": {
+      "description": "Start banner image URL",
+      "value": "https://files.catbox.moe/yu0yhe.jpg"
+    },
+    "LOG_CHANNEL_ID": {
+      "description": "Log channel or group chat ID",
+      "value": "-1003941797782"
+    },
+    "DEFAULT_QUANTITY": {
+      "description": "Default free order quantity",
+      "value": "100"
+    },
+    "MAX_FREE_QUANTITY": {
+      "description": "Max free order quantity",
+      "value": "500"
+    },
+    "COOLDOWN_SECONDS": {
+      "description": "Per-user order cooldown in seconds",
+      "value": "60"
+    }
+  },
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "free"
+    }
+  }
+}
